@@ -5,6 +5,7 @@ let
   configs = {
     niri = "niri";
     nvim = "nvim";
+    mango = "mango";
     alacritty = "dotfiles/alacritty";
   };
 in
@@ -19,6 +20,9 @@ in
     enable = true;
     settings.credential.helper = "manager";
     settings.credential."https://github.com".username = "DDvals";
+    settings.credential."https://github.com".email = "d.valsecchi88@gmail.com";
+    settings.credential.username = "DDvals";
+    settings.credential.email = "d.valsecchi88@gmail.com";
     settings.credential.credentialStore = "cache";
   };
   home.stateVersion = "26.05";
