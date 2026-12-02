@@ -34,6 +34,7 @@ in
     shellAliases = {
       nix-rebuild = "sudo nixos-rebuild switch --flake ~/nixos-dotfiles/";
       nix-clean = "sudo nix-collect-garbage -d";
+      nix-update = "cd ~/nixos-dotfiles && nix flake update";
     };
   };
 

@@ -15,5 +15,6 @@
     cargo
     nixpkgs-fmt
     nodejs
+    tree-sitter
   ];
 }

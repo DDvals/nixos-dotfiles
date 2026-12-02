@@ -7,6 +7,8 @@
     firefox
     zip
     unzip
+    gnutar
+    curl
     git
     git-credential-manager
     gcc
