@@ -10,7 +10,15 @@
    mangowm = {
       url = "github:mangowm/mango";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
-   }; 
+   };
+   noctalia = {
+     url = "github:noctalia-dev/noctalia/cachix";
+   };
+  };
+
+  nixConfig = {
+    extra-substituters = [ "https://noctalia.cachix.org" ];
+    extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" ];
   };
 
   outputs =
@@ -19,6 +27,7 @@
       nixpkgs,
       home-manager,
       mangowm,
+      noctalia,
       ...
     }:
     {
@@ -42,6 +51,7 @@
         modules = [
           ./hosts/nix-omen-vm/configuration.nix
 	  mangowm.nixosModules.mango
+          noctalia.nixosModules.default
           home-manager.nixosModules.home-manager
           {
             home-manager = {

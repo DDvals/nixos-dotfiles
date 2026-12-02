@@ -6,6 +6,7 @@ let
     niri = "niri";
     nvim = "nvim";
     mango = "mango";
+    noctalia = "noctalia";
     alacritty = "dotfiles/alacritty";
   };
 in
