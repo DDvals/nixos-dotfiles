@@ -4,6 +4,8 @@
   environment.systemPackages = with pkgs; [
     rofi
     wlr-randr
+    slurp
+    grim
   ];
 
   programs.mango = {
