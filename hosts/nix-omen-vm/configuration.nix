@@ -2,7 +2,7 @@
 # your system.  Help is available in the configuration.nix(5) man page
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
 {
   imports = [
@@ -12,6 +12,7 @@
     ../../modules/development.nix
     ../../modules/fonts.nix
     ../../modules/mango.nix
+    ../../modules/ai_stuff.nix
     ../../modules/qemu_guest.nix
   ];
 
@@ -89,6 +90,11 @@
     wget
     git
     alacritty
+    cosmic-files
+    cosmic-files
+    cosmic-icons
+    pop-icon-theme
+    hicolor-icon-theme
   ];
 
   # Some programs need SUID wrappers, can be configured further or are

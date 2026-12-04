@@ -25,11 +25,12 @@
     {
       self,
       nixpkgs,
+      nixpkgs-unstable,
       home-manager,
       mangowm,
       noctalia,
       ...
-    }:
+    }@inputs:
     {
       nixosConfigurations.nixos-vm = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
@@ -48,6 +49,7 @@
       };
 	nixosConfigurations.nix-omen-vm = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
+        specialArgs = { inherit inputs; };
         modules = [
           ./hosts/nix-omen-vm/configuration.nix
 	  mangowm.nixosModules.mango
